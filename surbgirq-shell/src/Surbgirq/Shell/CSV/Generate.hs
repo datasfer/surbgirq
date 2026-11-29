@@ -256,7 +256,7 @@ generateScripturesCSV configFile path outPath = do
                bookTestament = show book'testament
                bookName = show book'book
                lang = show   book'language
-               dialect = show  book'dialect
+               dialect = dialectLabel book'dialect
                translationID = T.unpack scripture'translationID
 
            TIO.putStrLn [qc|Book text path: {bookDir}|]
@@ -333,7 +333,7 @@ generateScripturesCSV configFile path outPath = do
                        let wordIDPrefix = concat ["word_", T.unpack book'shortName, "_", translationID,  "_", show  chapter'number, ".", show section'number,".", show verse'verse, ".", take 6 $ show . hash $ verse'content]
                        forM_ (zip [1..] verseWords) $ \(index,word) -> do
                          let wordID = concat [ wordIDPrefix, "-", show index]
-                             wordNodeLabels = wordLabels word (show book'language) (show book'dialect) arrayDel
+                             wordNodeLabels = wordLabels word (show book'language) (dialectLabel book'dialect) arrayDel
                              token = word
                              wordLine = [qc|{wordID}{del}{word}{del}{bookLabel}{del}{chapter'number}{del}{section'number}{del}{verse'verse}{del}{token}{del}{index}{del}{wordNodeLabels}|]
                              vwRel  = [qc|{verseID}{del}{wordID}|]
@@ -505,7 +505,7 @@ generateVerseCsv corporaConfig path outPath = do
          bookTestament = show book'testament
          bookName = T.toLower . T.pack  $ show book'book
          lang = show book'language
-         dialect = show book'dialect
+         dialect = dialectLabel book'dialect
 
 
 

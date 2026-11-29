@@ -50,7 +50,7 @@ instance Show TranslationID where
                E2004T       -> "e2004-T"
                V1805T       -> "v1805-T"
                Z1805T       -> "z1805-T"
-               SinodalT     -> "sinodal-T"
+               SinodalT     -> "s1876-T"      -- the Synodal of 1876: the books register's text s1876
                KJVT         -> "kjv-T"
                Narek_Grabar -> "narekaci-T"
                Narek_Xer    -> "narek_xer-T"

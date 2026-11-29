@@ -12,9 +12,10 @@ shared, so the graph can be rebuilt from the right sources, with credit.
 | **The 1994 Etchmiadzin translation**, modern Eastern Armenian in classical spelling, translated 1985–1991 | `e1994-T` (also `ar94`, a second digitization) | qahana.am pages; the Arak29 site | © Mother See of Holy Etchmiadzin and the Bible Society of Armenia | No |
 | **Narek in Mkrtich Kheranyan's modern translation** (Yerevan, 1960) | `narek_xer-T` | to be confirmed | © until the end of 2040 (the author died in 1970) | No |
 | **The Classical Armenian word list**: 49,955 word forms, 11,742 roots, grammar tags, 7,856 English glosses | `Armat`, `Token` | the Arak29 Foundation's annotated Classical Armenian Bible ([arak29.org/bible](https://arak29.org/bible/)) | "All Rights Reserved Arak29" | No |
+| **The Russian Synodal translation** (1876), in modern spelling, 77 books | `s1876-T` (`SinodalT`) | the text of the Russian Bible Guide, a 1995 program by CompTek and Arkadia, decoded from its floppies | The translation is public domain; this digitization is © 1993–1995 CompTek and Arkadia | No |
 
-The code also has IDs for translations the pipeline never loaded (`e2004-T`, the Russian Synodal, two more Narek
-translations); `theodata/corpora.conf` doesn't include them.
+The code also has IDs for translations the pipeline never loaded (`e2004-T`, two more Narek translations);
+`theodata/corpora.conf` doesn't include them.
 
 ## What "shared" will look like
 

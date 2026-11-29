@@ -15,6 +15,7 @@ module Surbgirq.Shell.Types.Scripture (
  , RefType(..)
  , RefTo(..)
  , Ref(..)
+ , dialectLabel
  ) where
 
 import Data.Aeson (Value)
@@ -60,7 +61,8 @@ data Book = Book
   , book'chapters  :: Int
   , book'testament :: Testament
   , book'language  :: Language
-  , book'dialect   :: Dialect
+  , book'dialect   :: Maybe Dialect
+  -- ^ Grabar or Ashxarhabar for an Armenian text; none for another language's (the Synodal's books list has none)
   , book'ref       :: Maybe Text
   , book'input     :: Maybe Text
 --                             , scripture'Year   :: Int
@@ -72,6 +74,11 @@ data Book = Book
   , book'output    :: Maybe Text
   -- ^ the path to store processed result
   } deriving (Show, Read)
+
+-- | A book's dialect as a graph label after its language's: ":Grabar", or "" for a book with none, so the labels
+-- read "AM:Grabar" or "RU".
+dialectLabel :: Maybe Dialect -> String
+dialectLabel = maybe "" ((':' :) . show)
 
 data Chapter = Chapter
     { chapter'number   :: Int

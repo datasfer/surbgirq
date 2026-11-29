@@ -55,6 +55,7 @@ abbr = [ AbbrTrans t (T.pack (show t) : toCmd t : typed t) | t <- [minBound .. m
       E2004T -> ["e2004T", "e2004", "e04", "e04T"]
       V1805T -> ["v1805T", "v1805", "v05", "v05T"]
       Z1805T -> ["z1805T", "z1805"]
+      SinodalT -> ["s1876T", "s1876"]
       AR94T  -> ["ar94", "ar94T"]
       KJVT   -> ["kjvT", "kjv"]
       _      -> []

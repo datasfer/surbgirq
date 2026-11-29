@@ -161,6 +161,10 @@ data Girq =
           | Corinthians3
           -- ^ Գ Կորնթացիս (the Corinthians' letter to Paul, and his answer)
 
+          -- the Synodal's book that no Armenian text prints apart
+          | EpistleJeremiah
+          -- ^ the Letter of Jeremiah (the Synodal's «Послание Иеремии»; Baruch 6 in the KJV's Apocrypha)
+
           | Narek
 
             deriving(Show, Eq, Generic, Read, Enum, Ord)

@@ -47,6 +47,17 @@ their folders; the other 46 of the Bible's 75 take the folder names of E1994's l
 after Ezekiel and after Revelation, in the folders `Appendix/2Esd` and `Appendix/3Cor`, so they reach the graph like the
 others.
 
+The Russian Synodal (1876), translation `s1876-T` (v1's `SinodalT`; its ID was `sinodal-T`), comes from the same private
+pipeline since November 2026: from the text of the Russian Bible Guide, a 1995 program, into `bible/ru/s1876`.
+`theodata/s1876-books.yaml` lists the program's 77 books in its order, with its own names (`title` the full name,
+`microName` its abbreviation) and the books register's IDs (`shortName`, and the folders `Old/<ID>` and `New/<ID>`); it
+has no `dialect`, which is optional since then, as Russian is neither Grabar nor Ashxarhabar. One of its books is in no
+Armenian text: the Letter of Jeremiah, `Girq`'s `EpistleJeremiah` (after `Corinthians3`). The Synodal names Ezra's books
+the other way round from the Armenian order (its «Ездра» is `Ezra2`, canonical Ezra; its «2 Ездры» is `Ezra1`, the
+Greek 1 Esdras), and `GirqAbbr` follows it. It prints verses with a letter after a number (2 Chronicles 36:23а–м, the
+Prayer of Manasseh; Esther's Greek additions): in the CSV such a verse has the number it follows, and its `ref` tells it
+apart (`s1876:2Chr.36.23a`).
+
 The scrapers cut the verse numbers' `<span>`s, the footnote links (`<a>`) and `<div>` elements out of each paragraph with
 `Scraper/Tags.hs`. It gives exactly what the PCRE patterns it replaced in November 2026 gave, quirks included (for
 example, an element ends at the first closing tag, and only if that tag is on the same line; its comments list them all),
@@ -62,12 +73,13 @@ stack exec -- surbgirq-shell --bible --csv -c ./theodata/corpora.conf -i ./data/
 - **`theodata/corpora.conf`** says what to convert: the scriptures (the YAML folders and their book lists) and the
   translations' metadata files.
 - **`theodata/*-translation.yaml`:** per translation: ID, name, year, language, dialect, spelling, translators, description.
-- **`theodata/*-books.yaml`:** per translation: each book's name, Armenian abbreviations, title, order, chapter count,
-  testament and input file.
-- **`theodata/books.tsv`:** the books register's identity table, one row per book the project knows. Those are the 75
-  books we support, Zohrab's five appendix pieces and Narek. Each row has the book's OSIS code, its `Girq` name (all
-  but the three appendix pieces Zohrab prints without verse numbers), its order, testament, division and English name,
-  and its scope (`supported`, `appendix` or `outside`) with the reason.
+- **`theodata/*-books.yaml`:** per translation: each book's name, abbreviations, title, order, chapter count,
+  testament, language, dialect (optional: an Armenian text's Grabar or Ashxarhabar) and input file.
+- **`theodata/books.tsv`:** the books register's identity table, one row per book the project knows. Those are the 76
+  books we support (Girq's 75 and the Synodal's Letter of Jeremiah, `EpJer`), Zohrab's five appendix pieces and Narek.
+  Each row has the book's OSIS code, its `Girq` name (all but the three appendix pieces Zohrab prints without verse
+  numbers), its order, testament, division and English name, and its scope (`supported`, `appendix` or `outside`) with
+  the reason.
   No program here reads it yet. The data pipeline's books register counts each text's chapters and verses against it
   and checks the books lists and `Girq` against it; the bot's table of book names will be made from it later.
 - **`--cypher`** writes Cypher statements instead (the older model of `surbgirq-db`); the import uses the CSVs.

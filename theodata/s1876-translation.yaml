@@ -1,0 +1,11 @@
+# The Russian Synodal (1876): its program's copy, the Russian Bible Guide (CompTek and Arkadia, 1995-96).
+- ID:       s1876-T
+  name:     "Синодальный перевод"
+  version:  "synodal"
+  from:     "hebrew greek"
+  year:     1876
+  language: "Русский"
+  lang:     RU
+  translators:
+           - "Святейший Синод"
+  description: "Синодальный перевод Библии (1876), текст программы «Библейский компьютерный справочник» (CompTek, Аркадия, 1995-1996)"

@@ -6,9 +6,9 @@ are in [docs/neo4j-import.md](../docs/neo4j-import.md).
 
 | Script | Loads | Into the database |
 |---|---|---|
-| `all-import.sh` | the 1994 translation (`e1994`), Zohrab 1805 (`v1805`), the KJV with the Theographic layer, and Narek in both versions (Kheranyan's and the Classical Armenian original) | `bibles` |
+| `all-import.sh` | the 1994 translation (`e1994`), Zohrab 1805 (`v1805`), the KJV with the Theographic layer, Narek in both versions (Kheranyan's and the Classical Armenian original), and the Russian Synodal (`s1876`, since November 2026) | `bibles` |
 | `kjv-import.sh` | the KJV with the Theographic layer | `kjv.graph` |
-| `v1805-import.sh`, `z1805-import.sh`, `ar94-import.sh` | one text each | a `….graph` database each |
+| `v1805-import.sh`, `s1876-import.sh`, `z1805-import.sh`, `ar94-import.sh` | one text each | a `….graph` database each |
 | `narek-xer.sh` | Narek in Kheranyan's translation | `narek.xeranyan` |
 | `narek-grabar.sh` | nothing yet (an empty file) | — |
 | `neo4j_4/` | the same imports for Neo4j 4.x (`neo4j-admin import --database=…`: `bibleam`, `somebibleam`, `vizbible`); `load_scv.sh` loads CSVs with Cypher instead | — |
@@ -85,3 +85,7 @@ The conclusion then: one books file per translation, as in the `e1994-J` fix.
 
 `e1994-J-import.sh` and `e1994-import.sh` were removed in November 2026. E1994 is one copy now, `bible/am/e1994`, made
 from its EPUB by the private Python pipeline, and `all-import.sh` loads it.
+
+`s1876-import.sh` was added in November 2026 with the Russian Synodal (`bible/ru/s1876`, made by the same pipeline): it
+loads the Synodal alone, like `v1805-import.sh` but without the Armenian word list. Its text has `;` inside verses, so
+its CSVs hold quoted fields (`"…;…"`), which `neo4j-admin` and `check-import.py` read as one field.

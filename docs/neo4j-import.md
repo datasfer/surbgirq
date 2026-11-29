@@ -31,7 +31,7 @@ docker exec -it neo bash          # then, inside the container: cd /scriptures/c
 ## The import
 
 The scripts are in [`scripts/`](../scripts/README.md). The main one, `all-import.sh`, loads the 1994 translation, Zohrab
-1805, the KJV with the Theographic layer, and both Narek texts into a database named `bibles`:
+1805, the KJV with the Theographic layer, both Narek texts and the Russian Synodal into a database named `bibles`:
 
 ```bash
 neo4j-admin database import full bibles \

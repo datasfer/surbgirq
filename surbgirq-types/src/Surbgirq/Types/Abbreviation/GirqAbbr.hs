@@ -167,6 +167,10 @@ abbr = [ -- * New Testament
        -- ^ Գ Եզրաս
        , (Corinthians3, cor3)
        -- ^ Գ Կորնթացիս
+
+       -- * The Synodal's
+       , (EpistleJeremiah, epjer)
+       -- ^ Послание Иеремии
        ,  (Narek, narek)
        -- ^ Narek
        ]
@@ -509,12 +513,15 @@ chron2 = [e1994Books chronAm, v1805Books chronGr, sinodalBooks chronRu, kjvBooks
 
 
 
+-- | The Synodal names the two books the other way round from the Armenian order: its «2 Ездры» («2 Езд») is the Greek
+-- 1 Esdras, Girq's Ezra1, and its «Ездра» («1 Езд»), the first book of Ezra, is canonical Ezra, Girq's Ezra2 (its
+-- program's names, read from rbible.exe).
 ezra1 :: [AbbrBook]
 ezra1 = [e1994Books ezraAm, v1805Books ezraGr, sinodalBooks ezraRu, kjvBooks ezraEn]
   where
     ezraGr = [""]
     ezraAm = ["Ա Եզրաս", "Ա Եզր"]
-    ezraRu = ["Первая книга Ездры","1 Езд", "1Езд", "Езд1"]
+    ezraRu = ["2 Ездры", "Вторая книга Ездры", "2 Езд", "2Езд", "Езд2"]
     ezraEn = ["1Ezra", "1Esdras", "Ezra1", "Ezra 1"]
 
 
@@ -523,7 +530,7 @@ ezra2 = [e1994Books ezraAm, v1805Books ezraGr, sinodalBooks ezraRu, kjvBooks ezr
   where
     ezraGr = [""]
     ezraAm = ["Բ Եզրաս", "Բ Եզր", "ԲԵզր", "ԵզրԲ", "Եզր Բ" ]
-    ezraRu = ["Вторая книга Ездры","2 Езд", "2Езд", "Езд2"]
+    ezraRu = ["Ездра", "Первая книга Ездры", "1 Езд", "1Езд", "Езд1"]
     ezraEn = ["2Ezra","Ezra", "2Esdras", "Ezra 2", "Ezra2"]
 
 neh :: [AbbrBook]
@@ -825,6 +832,16 @@ cor3 = [v1805Books cor3Gr, kjvBooks cor3En]
   where
     cor3Gr = ["Գ Կորնթացիս", "ԳԿորնթացիս", "ԳԿր", "Գ.Կր", "ԿրԳ"]
     cor3En = ["3Corinthians", "3 Corinthians", "3Cor", "Corinthians3", "Cor3"]
+
+
+-- | The Letter of Jeremiah, a book of its own in the Synodal (its program's «Послание Иеремии», «Посл Иер»), Baruch 6
+-- in the KJV's Apocrypha; no Armenian text prints it apart. Its constructor's name is in the English list, so
+-- 'findByAbbr' finds it as the graph's book name.
+epjer :: [AbbrBook]
+epjer = [sinodalBooks epjerRu, kjvBooks epjerEn]
+  where
+    epjerRu = ["Послание Иеремии", "Посл Иер"]
+    epjerEn = ["Letter of Jeremiah", "Epistle of Jeremiah", "EpJer", "EpistleJeremiah"]
 
 
 

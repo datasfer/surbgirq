@@ -37,10 +37,19 @@ main = hspec $ do
   -- A book's constructor name is the graph's book name, which the bot decodes from the API's verses, and the bot's
   -- paging text, which it reads back: both go through findByAbbr, so a book missing from GirqAbbr compiles but fails
   -- there at run time.
-  describe "findByAbbr" $
+  describe "findByAbbr" $ do
     it "finds every book by its constructor's name" $
       forM_ [Genesis ..] $ \book ->
         fmap fst (findByAbbr (T.pack (show book))) `shouldBe` Just book
+    -- The Synodal's program names canonical Ezra «Ездра» («1 Езд») and the Greek 1 Esdras «2 Ездры» («2 Езд»).
+    it "finds the Synodal's Ezra books by its program's names" $ do
+      findByAbbr "Ездра" `shouldBe` Just (Ezra2, SinodalT)
+      findByAbbr "1 Езд" `shouldBe` Just (Ezra2, SinodalT)
+      findByAbbr "2 Ездры" `shouldBe` Just (Ezra1, SinodalT)
+      findByAbbr "2 Езд" `shouldBe` Just (Ezra1, SinodalT)
+    it "finds the Letter of Jeremiah by its Synodal and English names" $ do
+      findByAbbr "Посл Иер" `shouldBe` Just (EpistleJeremiah, SinodalT)
+      findByAbbr "Letter of Jeremiah" `shouldBe` Just (EpistleJeremiah, KJVT)
 
   describe "settingOrDefault" $ do
     it "takes the translation the user's setting names" $

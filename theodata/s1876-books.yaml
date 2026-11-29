@@ -1,0 +1,85 @@
+# The Russian Synodal (1876), the text s1876 of the books register: its program's copy (s1876/app),
+# the Russian Bible Guide's 77 books in their order, with its own names (title: the full name, microName:
+# the abbreviation, read from rbible.exe's bytes) and the register's IDs (shortName, the folders).
+- info: "Синодальный перевод"
+  ID: s1876-Books
+  translationID: s1876-T
+  dataFolder: "./bible/ru/s1876"
+  books:
+     - { book: Genesis, microName: "Быт", shortName: Gen, language: RU, input: "Old/Gen", inputRef: "", title: "Бытие", orderNum: 1, chapters: 50, testament: Old}
+     - { book: Exodus, microName: "Исх", shortName: Exod, language: RU, input: "Old/Exod", inputRef: "", title: "Исход", orderNum: 2, chapters: 40, testament: Old}
+     - { book: Leviticus, microName: "Лев", shortName: Lev, language: RU, input: "Old/Lev", inputRef: "", title: "Левит", orderNum: 3, chapters: 27, testament: Old}
+     - { book: Numbers, microName: "Чис", shortName: Num, language: RU, input: "Old/Num", inputRef: "", title: "Числа", orderNum: 4, chapters: 36, testament: Old}
+     - { book: Deuteronomy, microName: "Втор", shortName: Deut, language: RU, input: "Old/Deut", inputRef: "", title: "Второзаконие", orderNum: 5, chapters: 34, testament: Old}
+     - { book: Joshua, microName: "Нав", shortName: Josh, language: RU, input: "Old/Josh", inputRef: "", title: "Иисус Навин", orderNum: 6, chapters: 24, testament: Old}
+     - { book: Judges, microName: "Суд", shortName: Judg, language: RU, input: "Old/Judg", inputRef: "", title: "Книга Судей", orderNum: 7, chapters: 21, testament: Old}
+     - { book: Ruth, microName: "Руфь", shortName: Ruth, language: RU, input: "Old/Ruth", inputRef: "", title: "Руфь", orderNum: 8, chapters: 4, testament: Old}
+     - { book: Kings1, microName: "1 Цар", shortName: 1Sam, language: RU, input: "Old/1Sam", inputRef: "", title: "1 Царств", orderNum: 9, chapters: 31, testament: Old}
+     - { book: Kings2, microName: "2 Цар", shortName: 2Sam, language: RU, input: "Old/2Sam", inputRef: "", title: "2 Царств", orderNum: 10, chapters: 24, testament: Old}
+     - { book: Kings3, microName: "3 Цар", shortName: 1Kgs, language: RU, input: "Old/1Kgs", inputRef: "", title: "3 Царств", orderNum: 11, chapters: 22, testament: Old}
+     - { book: Kings4, microName: "4 Цар", shortName: 2Kgs, language: RU, input: "Old/2Kgs", inputRef: "", title: "4 Царств", orderNum: 12, chapters: 25, testament: Old}
+     - { book: Chronicles1, microName: "1 Пар", shortName: 1Chr, language: RU, input: "Old/1Chr", inputRef: "", title: "1 Паралипоменон", orderNum: 13, chapters: 29, testament: Old}
+     - { book: Chronicles2, microName: "2 Пар", shortName: 2Chr, language: RU, input: "Old/2Chr", inputRef: "", title: "2 Паралипоменон", orderNum: 14, chapters: 36, testament: Old}
+     - { book: Ezra2, microName: "1 Езд", shortName: Ezra, language: RU, input: "Old/Ezra", inputRef: "", title: "Ездра", orderNum: 15, chapters: 10, testament: Old}
+     - { book: Nehemiah, microName: "Неем", shortName: Neh, language: RU, input: "Old/Neh", inputRef: "", title: "Неемия", orderNum: 16, chapters: 13, testament: Old}
+     - { book: Ezra1, microName: "2 Езд", shortName: 1Esd, language: RU, input: "Old/1Esd", inputRef: "", title: "2 Ездры", orderNum: 17, chapters: 9, testament: Old}
+     - { book: Tobith, microName: "Тов", shortName: Tob, language: RU, input: "Old/Tob", inputRef: "", title: "Товит", orderNum: 18, chapters: 14, testament: Old}
+     - { book: Judith, microName: "Иудифь", shortName: Jdt, language: RU, input: "Old/Jdt", inputRef: "", title: "Иудифь", orderNum: 19, chapters: 16, testament: Old}
+     - { book: Esther, microName: "Есф", shortName: Esth, language: RU, input: "Old/Esth", inputRef: "", title: "Есфирь", orderNum: 20, chapters: 10, testament: Old}
+     - { book: Job, microName: "Иов", shortName: Job, language: RU, input: "Old/Job", inputRef: "", title: "Иов", orderNum: 21, chapters: 42, testament: Old}
+     - { book: Psalms, microName: "Пс", shortName: Ps, language: RU, input: "Old/Ps", inputRef: "", title: "Псалтирь", orderNum: 22, chapters: 151, testament: Old}
+     - { book: Proverbs, microName: "Притч", shortName: Prov, language: RU, input: "Old/Prov", inputRef: "", title: "Притчи", orderNum: 23, chapters: 31, testament: Old}
+     - { book: Ecclesiastes, microName: "Еккл", shortName: Eccl, language: RU, input: "Old/Eccl", inputRef: "", title: "Екклесиаст", orderNum: 24, chapters: 12, testament: Old}
+     - { book: Songs, microName: "Песн", shortName: Song, language: RU, input: "Old/Song", inputRef: "", title: "Песнь Песней", orderNum: 25, chapters: 8, testament: Old}
+     - { book: Wisdom, microName: "Прем", shortName: Wis, language: RU, input: "Old/Wis", inputRef: "", title: "Прем. Соломона", orderNum: 26, chapters: 19, testament: Old}
+     - { book: Sirach, microName: "Сир", shortName: Sir, language: RU, input: "Old/Sir", inputRef: "", title: "Иисус, сын Сирахов", orderNum: 27, chapters: 52, testament: Old}
+     - { book: Esai, microName: "Ис", shortName: Isa, language: RU, input: "Old/Isa", inputRef: "", title: "Исаия", orderNum: 28, chapters: 66, testament: Old}
+     - { book: Jeremiah, microName: "Иер", shortName: Jer, language: RU, input: "Old/Jer", inputRef: "", title: "Иеремия", orderNum: 29, chapters: 52, testament: Old}
+     - { book: Voxb, microName: "Плач", shortName: Lam, language: RU, input: "Old/Lam", inputRef: "", title: "Плач Иеремии", orderNum: 30, chapters: 5, testament: Old}
+     - { book: EpistleJeremiah, microName: "Посл Иер", shortName: EpJer, language: RU, input: "Old/EpJer", inputRef: "", title: "Послание Иеремии", orderNum: 31, chapters: 1, testament: Old}
+     - { book: Baruq, microName: "Вар", shortName: Bar, language: RU, input: "Old/Bar", inputRef: "", title: "Варух", orderNum: 32, chapters: 5, testament: Old}
+     - { book: Ezekiel, microName: "Иез", shortName: Ezek, language: RU, input: "Old/Ezek", inputRef: "", title: "Иезекииль", orderNum: 33, chapters: 48, testament: Old}
+     - { book: Daniel, microName: "Дан", shortName: Dan, language: RU, input: "Old/Dan", inputRef: "", title: "Даниил", orderNum: 34, chapters: 14, testament: Old}
+     - { book: Hosea, microName: "Ос", shortName: Hos, language: RU, input: "Old/Hos", inputRef: "", title: "Осия", orderNum: 35, chapters: 14, testament: Old}
+     - { book: Hovel, microName: "Иоил", shortName: Joel, language: RU, input: "Old/Joel", inputRef: "", title: "Иоиль", orderNum: 36, chapters: 3, testament: Old}
+     - { book: Amos, microName: "Ам", shortName: Amos, language: RU, input: "Old/Amos", inputRef: "", title: "Амос", orderNum: 37, chapters: 9, testament: Old}
+     - { book: Abdiu, microName: "Авд", shortName: Obad, language: RU, input: "Old/Obad", inputRef: "", title: "Авдий", orderNum: 38, chapters: 1, testament: Old}
+     - { book: Hovnan, microName: "Иона", shortName: Jonah, language: RU, input: "Old/Jonah", inputRef: "", title: "Иона", orderNum: 39, chapters: 4, testament: Old}
+     - { book: Micah, microName: "Мих", shortName: Mic, language: RU, input: "Old/Mic", inputRef: "", title: "Михей", orderNum: 40, chapters: 7, testament: Old}
+     - { book: Navum, microName: "Наум", shortName: Nah, language: RU, input: "Old/Nah", inputRef: "", title: "Наум", orderNum: 41, chapters: 3, testament: Old}
+     - { book: Habakkuk, microName: "Авв", shortName: Hab, language: RU, input: "Old/Hab", inputRef: "", title: "Аввакум", orderNum: 42, chapters: 3, testament: Old}
+     - { book: Sohonia, microName: "Соф", shortName: Zeph, language: RU, input: "Old/Zeph", inputRef: "", title: "Софония", orderNum: 43, chapters: 3, testament: Old}
+     - { book: Angei, microName: "Агг", shortName: Hag, language: RU, input: "Old/Hag", inputRef: "", title: "Аггей", orderNum: 44, chapters: 2, testament: Old}
+     - { book: Zaqaria, microName: "Зах", shortName: Zech, language: RU, input: "Old/Zech", inputRef: "", title: "Захария", orderNum: 45, chapters: 14, testament: Old}
+     - { book: Maxaqia, microName: "Мал", shortName: Mal, language: RU, input: "Old/Mal", inputRef: "", title: "Малахия", orderNum: 46, chapters: 4, testament: Old}
+     - { book: Maccabees1, microName: "1 Мак", shortName: 1Macc, language: RU, input: "Old/1Macc", inputRef: "", title: "1 Маккавейская", orderNum: 47, chapters: 16, testament: Old}
+     - { book: Maccabees2, microName: "2 Мак", shortName: 2Macc, language: RU, input: "Old/2Macc", inputRef: "", title: "2 Маккавейская", orderNum: 48, chapters: 15, testament: Old}
+     - { book: Maccabees3, microName: "3 Мак", shortName: 3Macc, language: RU, input: "Old/3Macc", inputRef: "", title: "3 Маккавейская", orderNum: 49, chapters: 7, testament: Old}
+     - { book: Ezra3, microName: "3 Езд", shortName: 2Esd, language: RU, input: "Old/2Esd", inputRef: "", title: "3 Ездры", orderNum: 50, chapters: 16, testament: Old}
+     - { book: Matthew, microName: "Мф", shortName: Matt, language: RU, input: "New/Matt", inputRef: "", title: "От Матфея", orderNum: 1, chapters: 28, testament: New}
+     - { book: Mark, microName: "Мк", shortName: Mark, language: RU, input: "New/Mark", inputRef: "", title: "От Марка", orderNum: 2, chapters: 16, testament: New}
+     - { book: Luke, microName: "Лк", shortName: Luke, language: RU, input: "New/Luke", inputRef: "", title: "От Луки", orderNum: 3, chapters: 24, testament: New}
+     - { book: John, microName: "Ин", shortName: John, language: RU, input: "New/John", inputRef: "", title: "От Иоанна", orderNum: 4, chapters: 21, testament: New}
+     - { book: Acts, microName: "Деян", shortName: Acts, language: RU, input: "New/Acts", inputRef: "", title: "Деяния", orderNum: 5, chapters: 28, testament: New}
+     - { book: James, microName: "Иак", shortName: Jas, language: RU, input: "New/Jas", inputRef: "", title: "Иакова", orderNum: 6, chapters: 5, testament: New}
+     - { book: Peter1, microName: "1 Пет", shortName: 1Pet, language: RU, input: "New/1Pet", inputRef: "", title: "1 Петра", orderNum: 7, chapters: 5, testament: New}
+     - { book: Peter2, microName: "2 Пет", shortName: 2Pet, language: RU, input: "New/2Pet", inputRef: "", title: "2 Петра", orderNum: 8, chapters: 3, testament: New}
+     - { book: John1, microName: "1 Ин", shortName: 1John, language: RU, input: "New/1John", inputRef: "", title: "1 Иоанна", orderNum: 9, chapters: 5, testament: New}
+     - { book: John2, microName: "2 Ин", shortName: 2John, language: RU, input: "New/2John", inputRef: "", title: "2 Иоанна", orderNum: 10, chapters: 1, testament: New}
+     - { book: John3, microName: "3 Ин", shortName: 3John, language: RU, input: "New/3John", inputRef: "", title: "3 Иоанна", orderNum: 11, chapters: 1, testament: New}
+     - { book: Jude, microName: "Иуд", shortName: Jude, language: RU, input: "New/Jude", inputRef: "", title: "Иуды", orderNum: 12, chapters: 1, testament: New}
+     - { book: Romans, microName: "Рим", shortName: Rom, language: RU, input: "New/Rom", inputRef: "", title: "К Римлянам", orderNum: 13, chapters: 16, testament: New}
+     - { book: Corinthians1, microName: "1 Кор", shortName: 1Cor, language: RU, input: "New/1Cor", inputRef: "", title: "1 Коринфянам", orderNum: 14, chapters: 16, testament: New}
+     - { book: Corinthians2, microName: "2 Кор", shortName: 2Cor, language: RU, input: "New/2Cor", inputRef: "", title: "2 Коринфянам", orderNum: 15, chapters: 13, testament: New}
+     - { book: Galatians, microName: "Гал", shortName: Gal, language: RU, input: "New/Gal", inputRef: "", title: "К Галатам", orderNum: 16, chapters: 6, testament: New}
+     - { book: Ephesians, microName: "Еф", shortName: Eph, language: RU, input: "New/Eph", inputRef: "", title: "К Ефесянам", orderNum: 17, chapters: 6, testament: New}
+     - { book: Philippians, microName: "Флп", shortName: Phil, language: RU, input: "New/Phil", inputRef: "", title: "К Филиппийцам", orderNum: 18, chapters: 4, testament: New}
+     - { book: Colossians, microName: "Кол", shortName: Col, language: RU, input: "New/Col", inputRef: "", title: "К Колоссянам", orderNum: 19, chapters: 4, testament: New}
+     - { book: Thessalonians1, microName: "1 Фес", shortName: 1Thess, language: RU, input: "New/1Thess", inputRef: "", title: "1 Фессалоникийцам", orderNum: 20, chapters: 5, testament: New}
+     - { book: Thessalonians2, microName: "2 Фес", shortName: 2Thess, language: RU, input: "New/2Thess", inputRef: "", title: "2 Фессалоникийцам", orderNum: 21, chapters: 3, testament: New}
+     - { book: Timothy1, microName: "1 Тим", shortName: 1Tim, language: RU, input: "New/1Tim", inputRef: "", title: "1 Тимофею", orderNum: 22, chapters: 6, testament: New}
+     - { book: Timothy2, microName: "2 Тим", shortName: 2Tim, language: RU, input: "New/2Tim", inputRef: "", title: "2 Тимофею", orderNum: 23, chapters: 4, testament: New}
+     - { book: Titus, microName: "Тит", shortName: Titus, language: RU, input: "New/Titus", inputRef: "", title: "К Титу", orderNum: 24, chapters: 3, testament: New}
+     - { book: Philemon, microName: "Флм", shortName: Phlm, language: RU, input: "New/Phlm", inputRef: "", title: "К Филимону", orderNum: 25, chapters: 1, testament: New}
+     - { book: Hebrews, microName: "Ев", shortName: Heb, language: RU, input: "New/Heb", inputRef: "", title: "К Евреям", orderNum: 26, chapters: 13, testament: New}
+     - { book: Revelation, microName: "Откр", shortName: Rev, language: RU, input: "New/Rev", inputRef: "", title: "Откровение", orderNum: 27, chapters: 22, testament: New}

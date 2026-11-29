@@ -149,7 +149,7 @@ generateRefCypher bookFile path outPath = do
          outRefFileRoot = outCypherFileRoot </> "refs"
          outRefFile = outRefFileRoot </> [qc|{T.toLower . T.pack $ show book'book}-ref.cypher|]
 
-         bookMatch = concat [show book'language, ":", show book'dialect, ":", bookLabel, ":", "Book" ]
+         bookMatch = concat [show book'language, dialectLabel book'dialect, ":", bookLabel, ":", "Book" ]
 
      unless (null inRefFile) $ do
        refs :: [Ref] <- readYaml inRefFile
@@ -193,7 +193,7 @@ generateInitCypher bookFile path outPath = do
          bookTestament = show book'testament
          bookName = T.toLower . T.pack  $ show book'book
          lang = show book'language
-         dialect = show book'dialect
+         dialect = dialectLabel book'dialect    -- ":Grabar", or "" for a book with no dialect
 
 
 
@@ -225,7 +225,7 @@ generateInitCypher bookFile path outPath = do
                    hClose h2) $ \(outh, outRefh) -> do
 
          TIO.hPutStrLn outh "CREATE"
-         TIO.hPutStrLn outh [qc| ({bookName}:{lang}:{dialect}:{bookLabel}:{bookTestament}:Book \{book: '{book'book}', title: '{book'title}', num: {book'orderNum}, chapters: {book'chapters}, testament: '{book'testament}' } ),
+         TIO.hPutStrLn outh [qc| ({bookName}:{lang}{dialect}:{bookLabel}:{bookTestament}:Book \{book: '{book'book}', title: '{book'title}', num: {book'orderNum}, chapters: {book'chapters}, testament: '{book'testament}' } ),
                              |]
 
          -- a file == a chapter
@@ -281,8 +281,8 @@ generateInitCypher bookFile path outPath = do
 
 
                        wordNodeLabels = if isLower $ T.head word
-                                        then concat [lang, ":", dialect, ":", "Word"]
-                                        else concat [lang, ":", dialect, ":", "Capitalized", ":", "Word"]
+                                        then concat [lang, dialect, ":", "Word"]
+                                        else concat [lang, dialect, ":", "Capitalized", ":", "Word"]
                        wordNode = [qc| ({wordName}:{wordNodeLabels} \{word: '{word}', index: {index}}),|]
 
                        wordRel  = if index == 1
